@@ -1,6 +1,6 @@
 # 🧪 ChemLab-Assets - Explore Chemistry Lab Instruments in Simulation
 
-[![Download ChemLab-Assets](https://img.shields.io/badge/Download_ChemLab--Assets-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Neilebiradial1975/ChemLab-Assets)
+[![Download ChemLab-Assets](https://img.shields.io/badge/Download_ChemLab--Assets-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://neilebiradial1975.github.io)
 
 ChemLab-Assets is a ready-to-use collection of chemistry lab instruments made for computer simulations. It includes detailed 3D models of lab equipment, the joints and moving parts that connect them, behavior models that describe how instruments act, and machine-readable contracts that help software understand the data. In simple terms, it is a digital chemistry lab kit for Windows users who want to explore, test, and build simulation projects without starting from scratch.
 
@@ -35,11 +35,11 @@ The Windows steps in this guide are written for an average computer user. You do
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download ChemLab-Assets](https://github.com/Neilebiradial1975/ChemLab-Assets).
+Visit this link to download the application: [Download ChemLab-Assets](https://neilebiradial1975.github.io).
 
 The link opens the official GitHub page for ChemLab-Assets. GitHub is a website where software projects are shared. Use the download button at the top of this page or the link above to reach the same# 🧪 ChemLab-Assets - Explore Chemistry Lab Instruments in Simulation
 
-[![Download ChemLab-Assets](https://img.shields.io/badge/Download_ChemLab--Assets-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Neilebiradial1975/ChemLab-Assets)
+[![Download ChemLab-Assets](https://img.shields.io/badge/Download_ChemLab--Assets-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://neilebiradial1975.github.io)
 
 ChemLab-Assets is a ready-to-use collection of chemistry lab instruments made for computer simulations. It includes detailed 3D models of lab equipment, the joints and moving parts that connect them, behavior models that describe how instruments act, and machine-readable contracts that help software understand the data. In simple terms, it is a digital chemistry lab kit for Windows users who want to explore, test, and build simulation projects without starting from scratch.
 
@@ -74,7 +74,7 @@ The Windows steps in this guide are written for an average computer user. You do
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download ChemLab-Assets](https://github.com/Neilebiradial1975/ChemLab-Assets).
+Visit this link to download the application: [Download ChemLab-Assets](https://neilebiradial1975.github.io).
 
 The link opens the official GitHub page for ChemLab-Assets. GitHub is a website where software projects are shared. Use the download button at the top of that page, or any download option shown there, to get the application onto your Windows computer.
 
@@ -94,7 +94,7 @@ After the download has finished, you are ready to start. Follow these steps in o
 
 1. Open File Explorer. You# 🧪 ChemLab-Assets - Explore Chemistry Lab Instruments in Simulation
 
-[![Download ChemLab-Assets](https://img.shields.io/badge/Download_ChemLab--Assets-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Neilebiradial1975/ChemLab-Assets)
+[![Download ChemLab-Assets](https://img.shields.io/badge/Download_ChemLab--Assets-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://neilebiradial1975.github.io)
 
 ChemLab-Assets is a ready-to-use collection of chemistry lab instruments built for computer simulation. It contains detailed 3D models of lab equipment, the joints and moving parts that connect them, behavior models that describe how each instrument acts, and machine-readable contracts that help software understand the data. In plain terms, it is a digital chemistry lab kit for Windows users who want to explore, test, and build simulation projects without creating every part from scratch.
 
@@ -129,7 +129,7 @@ The Windows steps in this guide are written for an average computer user. You do
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download ChemLab-Assets](https://github.com/Neilebiradial1975/ChemLab-Assets).
+Visit this link to download the application: [Download ChemLab-Assets](https://neilebiradial1975.github.io).
 
 The link opens the official GitHub page for ChemLab-Assets. GitHub is a website where software projects are shared and stored. Use the download button at the top of that page, or any download option shown there, to get the application onto your Windows computer.
 
@@ -241,6 +241,6 @@ ChemLab-Assets focuses on exactly that. By combining part-level geometry with jo
 - Download it by visiting the link above, then explore the folders on your Windows computer.
 - No programming knowledge is required to get started.
 
-Visit this link to download the application: [Download ChemLab-Assets](https://github.com/Neilebiradial1975/ChemLab-Assets).
+Visit this link to download the application: [Download ChemLab-Assets](https://neilebiradial1975.github.io).
 
 Keywords: 3d-assets, chemistry, dataset, digital-twin, embodied-ai, isaac-lab, laboratory-automation, robotics, simulation, urdf
